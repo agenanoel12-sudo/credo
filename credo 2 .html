@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credo Nursery and Primary School</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#cfeafc;--white:#fff;--navy:#123a63;--sun:#ffc933;--red:#d9483b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky);color:var(--navy);font:17px/1.6 Nunito,Arial,sans-serif}
+h1,h2,h3{font-family:'Baloo 2',Arial,sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem)}
+h2{font-size:2rem}
+a{color:inherit}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:2}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:12px;padding-bottom:12px}
+nav a{text-decoration:none;font-weight:700}
+nav a:hover{color:var(--sun)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:30px;padding-top:45px;padding-bottom:45px}
+header div{flex:1 1 320px}
+header svg{flex:1 1 280px;max-width:100%}
+.motto{font-size:1.3rem;font-weight:700}
+.btn{display:inline-block;background:var(--sun);padding:12px 24px;border-radius:30px;font-weight:700;text-decoration:none}
+section{padding:40px 0;scroll-margin-top:60px}
+.band{background:var(--white)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.box{border-top:8px solid var(--sun);background:#eef8ff;padding:18px;border-radius:10px}
+figure{margin:0;background:var(--white);padding:8px;border-radius:10px}
+figure div{aspect-ratio:4/3;background:#9fd2f5;border-radius:6px;display:grid;place-items:center;position:relative;overflow:hidden;font-weight:700}
+figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{text-align:center;padding-top:6px}
+footer{background:var(--navy);color:#fff;padding:30px 0}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#home">Home</a><a href="#about">About</a><a href="#admissions">Admissions</a><a href="#academics">Academics</a><a href="#policies">School Policies</a><a href="#media">Media</a><a href="#contact">Contact Us</a>
+</div></nav>
+
+<header id="home"><div class="wrap">
+<div>
+<h1>Credo Nursery and Primary School</h1>
+<p class="motto">"Your school motto here"</p>
+<p>A safe and caring place where children learn, play and grow.</p>
+<a class="btn" href="#admissions">Join our school</a>
+</div>
+<svg viewBox="0 0 300 220" role="img" aria-label="Drawing of a school building">
+<circle cx="255" cy="40" r="25" fill="#ffc933"/>
+<rect x="40" y="100" width="220" height="100" fill="#fff"/>
+<path d="M25 105L150 35L275 105Z" fill="#d9483b"/>
+<rect x="130" y="140" width="40" height="60" fill="#123a63"/>
+<path d="M60 125h45v35H60zM195 125h45v35h-45z" fill="#6bb8ee"/>
+<rect y="200" width="300" height="20" fill="#5bae5b"/>
+</svg>
+</div></header>
+
+<section id="about" class="band"><div class="wrap">
+<h2>About us</h2>
+<p>Credo Nursery and Primary School welcomes children from Baby Class to Primary Seven. We help every child build strong reading, writing and number skills, good manners and confidence.</p>
+</div></section>
+
+<section id="academics"><div class="wrap">
+<h2>Academics</h2>
+<div class="grid">
+<div class="box"><h3>Nursery</h3>Baby, Middle and Top Class. Learning through songs, stories, play and early numbers.</div>
+<div class="box"><h3>Lower primary</h3>Primary 1 to 3. Literacy, numeracy, English and creative activities.</div>
+<div class="box"><h3>Upper primary</h3>Primary 4 to 7. English, Mathematics, Science, Social Studies and preparation for PLE.</div>
+</div>
+</div></section>
+
+<section id="admissions" class="band"><div class="wrap">
+<h2>Admissions</h2>
+<ol>
+<li>Visit the school office or call us.</li>
+<li>Fill in the admission form.</li>
+<li>Bring the child's previous report (if any) and passport photos.</li>
+<li>Receive the fees structure and reporting date.</li>
+</ol>
+</div></section>
+
+<section id="policies"><div class="wrap">
+<h2>School policies</h2>
+<ul>
+<li>Arrive on time and in full school uniform.</li>
+<li>Respect teachers, classmates and school property.</li>
+<li>Parents should report absences to the class teacher.</li>
+</ul>
+</div></section>
+
+<section id="media" class="band"><div class="wrap">
+<h2>Credo through the lens</h2>
+<div class="grid">
+<figure><div>photo1.jpg<img src="photo1.jpg" alt="Classroom" onerror="this.remove()"></div><figcaption>In class</figcaption></figure>
+<figure><div>photo2.jpg<img src="photo2.jpg" alt="Playground" onerror="this.remove()"></div><figcaption>Play time</figcaption></figure>
+<figure><div>photo3.jpg<img src="photo3.jpg" alt="Sports day" onerror="this.remove()"></div><figcaption>Sports day</figcaption></figure>
+<figure><div>photo4.jpg<img src="photo4.jpg" alt="Music and dance" onerror="this.remove()"></div><figcaption>Music and dance</figcaption></figure>
+<figure><div>photo5.jpg<img src="photo5.jpg" alt="School compound" onerror="this.remove()"></div><figcaption>Our compound</figcaption></figure>
+<figure><div>photo6.jpg<img src="photo6.jpg" alt="Teachers" onerror="this.remove()"></div><figcaption>Our teachers</figcaption></figure>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap grid">
+<div><h3>Get in touch</h3>Phone: +256 7XX XXX XXX<br>Email: your-email@example.com<br>Address: Plot number, street, town</div>
+<div><h3>Work hours</h3>Monday to Saturday<br>07:00 to 17:00</div>
+<div><h3>Visit us</h3>Parents and guardians are welcome at the school office.<br>&copy; 2026 Credo Nursery and Primary School</div>
+</div></footer>
+</body>
+</html>
